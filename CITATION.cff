@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it replicates."
+authors:
+  - family-names: "Wu"
+    given-names: "Victor Wai Hung"
+title: "Courier Principle — Experiments"
+version: 1.0.0
+date-released: 2026-12-01
+url: "https://github.com/USERNAME/courier-principle-experiments"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Wu"
+      given-names: "Victor Wai Hung"
+  title: "The Courier Principle: Requests, Not Addresses, at the Boundary of Heterogeneous Systems"
+  year: 2026
+  journal: "arXiv (cs.AR), in preparation"
+license: MIT
